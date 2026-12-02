@@ -1,43 +1,37 @@
-# KANalogue 原论文画图数据
+# KANalogue Original Paper: Figure and Table Data
 
-本目录汇集论文 Fig. 4、Fig. 5、Table 1、Table 2 的现存数据。原始文件按字节复制；每份来源、Git 状态、大小和 SHA256 记录在 `source_manifest.json`。论文印刷表格的人工转录单独保存在 `tables/published_values.json`。共复制 110 份原始文件（158,056,125 字节）；已逐份核对来源和目标的大小、SHA256 及来源 Git 跟踪状态，均一致。
+This directory collects surviving data for Figures 4 and 5 and Tables 1 and 2 of the KANalogue paper. The original files were copied byte for byte. `source_manifest.json` records each file's provenance, tracking status in its source repository, size, and SHA256 hash. The printed table values were transcribed separately into `tables/published_values.json`. The collection contains 110 original files totaling 158,056,125 bytes; every source and destination file was checked for matching size and SHA256 hash, and the source Git tracking status was verified.
 
-## 当前工作目录的完整性
+## Completeness of the source workspace
 
-当前整理仓库已有 Fig. 4 六份组合 CSV，且均由 Git 跟踪；Table 1/2 的六份历史三次实验 CSV、Fig. 5a 本地工作簿、论文 PDF 和部分噪声结果虽在本地，但未被当前仓库 Git 跟踪。远程 `ricky` 单独检出时缺少历史画图 Notebook、Fig. 4 原图数据及 Table 1/2 历史汇总；Fig. 5b 的完整高斯原始 CSV 则在 `ricky` 中。六份本地 Table 1/2 历史 CSV 与 `tjr` 跟踪的对应文件哈希一致。
+Before this collection was imported into GitHub, the local KANalogue workspace already contained six Git-tracked CSV files for the Figure 4 basis-combination results. It also contained six historical three-run CSV files for Tables 1 and 2, a local Figure 5a workbook, the paper PDF, and some noise results as untracked files. A checkout of the Gitee `ricky` branch alone lacked the historical plotting notebooks, Figure 4 plotting CSV files, and Table 1/2 summaries; it did contain the full Gaussian noise data for Figure 5b. The six local historical Table 1/2 CSV files are byte-identical to their Git-tracked counterparts on the `tjr` branch.
 
-## 来源
+## Sources
 
-- `gitee_ricky`：Gitee `JohnnyAD/kanalogue_code` 的 `ricky` 分支，提交 `97d10d595c0167b11f4a805b1eb6e28838725c5d`。保存新版代码、器件曲线和 Fig. 5b 所需的完整高斯扰动结果。
-- `gitee_tjr`：同一 Gitee 仓库的 `tjr` 分支，提交 `aaa4b581cea602092a8fa88f4658f5b585731661`。保存历史画图 Notebook、Fig. 4 数据、Fig. 5a 工作簿和 Table 1/2 的三次实验汇总。
-- 本地 KANalogue 整理仓库：补充论文 PDF、Fig. 5a 更符合论文横轴的工作簿和附录画图数据。本地工作簿及论文 PDF 原先未被本地整理仓库的 Git 跟踪。
+- `gitee_ricky`: the `ricky` branch of [JohnnyAD/kanalogue_code](https://gitee.com/JohnnyAD/kanalogue_code), commit `97d10d595c0167b11f4a805b1eb6e28838725c5d`. This supplies the newer code, device curves, and full Gaussian perturbation results relevant to Figure 5b.
+- `gitee_tjr`: the `tjr` branch of the same Gitee repository, commit `aaa4b581cea602092a8fa88f4658f5b585731661`. This supplies historical plotting notebooks, Figure 4 data, Figure 5a workbooks, and three-run summaries for Tables 1 and 2.
+- `local_archive`: the previously organized local KANalogue workspace. This supplies the paper PDF, the local workbook whose horizontal-axis values better match Figure 5a, and appendix plotting data. The workbook and PDF were not tracked in that source workspace.
 
-本目录单独存放时不含 Git 元数据；复制进 GitHub 仓库后由外层仓库跟踪。`source_manifest.json` 中的 `source_git_tracked` 表示**来源文件**在相应仓库中的状态。
+This directory has no Git metadata of its own; in this GitHub copy it is tracked by the enclosing repository. The `source_git_tracked` field in `source_manifest.json` describes the **source file**, not its tracking status in this GitHub repository.
 
-## 主要图表与数据
+## Main figures and tables
 
-| 论文位置 | 使用的数据 | 覆盖与注意事项 |
+| Paper item | Data | Coverage and limitations |
 | --- | --- | --- |
-| Fig. 4b–g | `fig4/ablation_data/` 的 6 份 CSV | 三个数据集各有固定结构和等参数两份数据；每份含 15 种基函数组合。12 个 KANalogue 表格准确率均可在其中匹配。 |
-| Fig. 4 器件基函数 | `fig4/device_curves/` 的 12 份 CSV | 四种器件的 univariate spline 采样点、样条节点和系数，来自 `ricky`。Fig. 4a 为流程示意图。 |
-| Fig. 5a | `fig5a/published_plot_workbook/samenode-new.xlsx` | 63 个点；隐藏节点横轴的九档与论文一致。另保留 `tjr_original_workbook/` 和 `plot_result_workbook/` 两种不同的历史工作簿，不能互换。 |
-| Fig. 5b | `fig5b/full_gaussian/scale-{small,mid,large}/{MNIST,FMNIST}/gauss_noise.csv` | 六份 `ricky` 跟踪的完整原始数据；模型参数量及曲线末端最低准确率与论文图一致。 |
-| Table 1、Table 2 | `tables/published_values.json`、`tables/three_run_archive/`、`fig4/ablation_data/` | JSON 为论文印刷值的逐行转录（36 行）；三次实验 CSV 为历史原始汇总。KANalogue 行以 Fig. 4 CSV 核对。 |
-| 附录超参数图 | `appendix/hyper_data_local/` | 35 份本地 CSV，保留供后续画附录图；本次未逐图核对。 |
+| Figure 4b-g | Six CSV files in `fig4/ablation_data/` | Each of the three datasets has a fixed-architecture result and an approximately equal-parameter result. Each file covers all 15 nonempty basis-function combinations. The 12 KANalogue accuracy entries in Tables 1 and 2 can be matched to these files. |
+| Device basis functions in Figure 4 | Twelve CSV files in `fig4/device_curves/` | Sample points, spline knots, and coefficients for four devices, from `ricky`. Figure 4a is a workflow schematic. |
+| Figure 5a | `fig5a/published_plot_workbook/samenode-new.xlsx` | Contains 63 plotting points. Its nine hidden-node counts on the horizontal axis match the paper. Two different historical workbooks are retained in `tjr_original_workbook/` and `plot_result_workbook/`; they are not interchangeable. |
+| Figure 5b | `fig5b/full_gaussian/scale-{small,mid,large}/{MNIST,FMNIST}/gauss_noise.csv` | Six complete raw files tracked on `ricky`. Their model parameter counts and lowest accuracies at the high-noise end are consistent with the published curves. |
+| Tables 1 and 2 | `tables/published_values.json`, `tables/three_run_archive/`, and `fig4/ablation_data/` | The JSON file transcribes all 36 printed rows. The three-run CSV files are historical experimental summaries. The printed KANalogue rows were cross-checked against the Figure 4 CSV files. |
+| Appendix hyperparameter plots | `appendix/hyper_data_local/` | Thirty-five local CSV files retained for later appendix plotting; they were not checked against every individual appendix figure in this collection. |
 
-`notebooks/` 中四个 Notebook 来自 `tjr` 分支。`local_uncommitted_changes.patch` 是历史未提交绘图改动的原始补丁，单独保留。
+The four notebooks in `notebooks/` came from the `tjr` branch. `notebooks/local_uncommitted_changes.patch` separately preserves historical uncommitted plotting changes.
 
-## 仍需注意的来源差异
+## Provenance and numerical caveats
 
-1. Fig. 5b 论文图注写每个噪声级使用 `10^4` 次系数扰动并报告最低准确率。六份 `full_gaussian/` CSV 各噪声级有四万余行，与论文的模型规模及曲线末端数值匹配，但旧 Notebook 指向已不存在的 `repeat-noise/`，无法仅凭现有文件确定论文当时从四万余行中选择哪一万个样本。Gitee `ricky` 提交中的 `scripts/noise_plot.py` 可读取这些高斯结果，但默认包含五档模型规模；论文图只显示三档，因此也不能确定它就是最终出图脚本。`historical_archive/guass-noise/` 和 `uniform-noise/` 是另一次历史结果，不能直接代替这六份完整数据。
-2. Fig. 5a 的本地工作簿与 `tjr` 原始工作簿哈希不同。本地版本的隐藏节点数对应论文横轴 `64/144/256`、`320/640/768`、`1280/1536/1792`；`tjr` 版本仅作来源对照。
-3. Table 1/2 的三次实验 CSV 不能直接当作论文最终表格。Table 1 CIFAR 的 MLP(CMTD) 为论文 `38.99%`、CSV 三次均值 `32.98%`，目前没有找到能直接追溯到 `38.99%` 的原始实验行；Table 2 同项为 `40.02%`、均值 `35.63%`。Table 1 B-spline 的 FashionMNIST/CIFAR 参数量分别为论文 `1,219,584/20,462,592`、CSV `1,422,848/23,873,024`。CSV 中部分 KANalogue 行也与论文不同；论文 KANalogue 行与 Fig. 4 CSV 一致。
-4. `fig4/upstream_training_summaries/` 与 `tables/other_plot_result_sources/` 是支持追溯的历史数据，不作为论文图表的唯一数值依据。
+1. The Figure 5b caption specifies `10^4` coefficient perturbations per noise level and reports the lowest accuracy. Each of the six files in `full_gaussian/` contains more than 40,000 rows per noise level. Their model sizes and high-noise curve endpoints match the paper, but the surviving files do not establish which 10,000 samples were used for the published plot. The old notebook refers to a missing `repeat-noise/` directory. The `ricky` commit's `scripts/noise_plot.py` can read the Gaussian results, but it defaults to five model sizes, while the published figure shows three; it cannot be confirmed as the final plotting script. The files in `historical_archive/guass-noise/` and `uniform-noise/` are other historical runs and cannot replace the six complete files.
+2. The local Figure 5a workbook has a different hash from the original `tjr` workbook. Its hidden-node counts match the paper's horizontal-axis groups: `64/144/256`, `320/640/768`, and `1280/1536/1792`. The `tjr` version is retained for provenance comparison; the match of the full plotted values has not been established solely from the horizontal axis.
+3. The three-run CSV files for Tables 1 and 2 must not be treated as the final published tables. For CIFAR-10 MLP(CMTD), Table 1 prints `38.99%`, whereas the historical CSV has a three-run mean of `32.98%`; no raw experimental row directly supporting `38.99%` has been found. Table 2 prints `40.02%` for the same model, whereas the historical mean is `35.63%`. For the FashionMNIST and CIFAR-10 B-spline models in Table 1, the printed parameter counts are `1,219,584` and `20,462,592`, versus `1,422,848` and `23,873,024` in the historical CSV. Some historical KANalogue rows also differ from the paper; the printed KANalogue rows agree with the Figure 4 CSV files.
+4. `fig4/upstream_training_summaries/` and `tables/other_plot_result_sources/` are supporting historical records, not sole numerical sources for the published figures and tables.
 
-不要把 `tables/published_values.json` 解释为重新计算的实验均值。引用实验结果时，使用论文印刷值并保留上述差异说明；重新画图时，优先从相应原始 CSV／工作簿读数。
-
-
-
-
-
-
+`tables/published_values.json` contains transcribed printed values, **not** experimental means recalculated from the archived CSV files. When citing results, use the paper's printed values and retain the caveats above. When redrawing a figure, read the corresponding original CSV file or workbook.
