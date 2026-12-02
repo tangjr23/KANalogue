@@ -1,0 +1,4 @@
+learning_rate,hidden_dims,batch_size,TD_basis,total_parameter,noise_std,train_loss,train_acc,val_loss,val_acc,test_acc,epochs_used,train_time
+0.0013,32,32,Z21-Z15-ZAZ_21,19882,0.0,0.1311,0.9562,0.2211,0.9347,0.9332,82,5286.34
+0.0013,64,32,Z21-Z15-ZAZ_21,39754,0.0,0.0907,0.9687,0.2136,0.9412,0.9391,50,3233.36
+0.0013,64-16,32,Z21-Z15-ZAZ_21,41434,0.0,0.1237,0.9584,0.1788,0.9422,0.9397,96,7549.35

@@ -1,0 +1,1120 @@
+{
+  "schema_version": 1,
+  "paper": "KANalogue: Device-Native Kolmogorov-Arnold Networks",
+  "created_at_local_date": "2026-12-02",
+  "source_repository": "https://gitee.com/JohnnyAD/kanalogue_code.git",
+  "branches": {
+    "gitee_ricky": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+    "gitee_tjr": "aaa4b581cea602092a8fa88f4658f5b585731661"
+  },
+  "records": [
+    {
+      "role": "publication_reference",
+      "destination": "manuscript/KANalogue.pdf",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "papers/23917_KANalogue_Device_Native_.pdf",
+      "source_git_tracked": false,
+      "bytes": 7616373,
+      "sha256": "722757e5e18f118bbccfcef35b6ab2d4d498c4953d4c5b8d3923b1baff93ab2a"
+    },
+    {
+      "role": "historical_plotting_edits",
+      "destination": "notebooks/local_uncommitted_changes.patch",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/local_changes/notebook_repo.patch",
+      "source_git_tracked": false,
+      "bytes": 5779451,
+      "sha256": "49b9e32c2ed224f829730a03b6b52c8c94f4d10cd2e1ecfbe5247cbbef4fdd60"
+    },
+    {
+      "role": "published_figure4",
+      "destination": "fig4/ablation_data/splinecifar.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/ablation_data/splinecifar.csv",
+      "source_git_tracked": true,
+      "bytes": 1516,
+      "sha256": "71eaa15b4ac39f64b57b3eb4c30ff9c77ee539c2b894750a7d8c023d83436b32"
+    },
+    {
+      "role": "published_figure4",
+      "destination": "fig4/ablation_data/splinecifar_param.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/ablation_data/splinecifar_param.csv",
+      "source_git_tracked": true,
+      "bytes": 1475,
+      "sha256": "c435ae0553d5cac552453501278b2dac83b3aea166fb84a52817b722a48cde1c"
+    },
+    {
+      "role": "published_figure4",
+      "destination": "fig4/ablation_data/splineFM.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/ablation_data/splineFM.csv",
+      "source_git_tracked": true,
+      "bytes": 1388,
+      "sha256": "6c4528f50143dd8fc90766c336a94f07b667754d168b26c35c5d4a215b4bcfa0"
+    },
+    {
+      "role": "published_figure4",
+      "destination": "fig4/ablation_data/splineFM_param.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/ablation_data/splineFM_param.csv",
+      "source_git_tracked": true,
+      "bytes": 1426,
+      "sha256": "81d540bad10f7af9d24f1d4820b77c76c904e7e928d9008ef706b9bd96b9c911"
+    },
+    {
+      "role": "published_figure4",
+      "destination": "fig4/ablation_data/splineMNIST.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/ablation_data/splineMNIST.csv",
+      "source_git_tracked": true,
+      "bytes": 1357,
+      "sha256": "43d0e48b92cd8250e4e40826ef157aa589f667c831cbcac847cf4da9a70e83f0"
+    },
+    {
+      "role": "published_figure4",
+      "destination": "fig4/ablation_data/splineMNIST_param.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/ablation_data/splineMNIST_param.csv",
+      "source_git_tracked": true,
+      "bytes": 1401,
+      "sha256": "edddd7b1307b5c2669b0bd09920c0e57cc36d6cbc387d82e97c3885ab5d7fe9e"
+    },
+    {
+      "role": "device_curve",
+      "destination": "fig4/device_curves/a21_coefficients.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "IVcurve/univariate/pos-larger/a21_coefficients.csv",
+      "source_git_tracked": true,
+      "bytes": 923,
+      "sha256": "d64b41f90f43515fe430c41ac1251b2078653044e9fd07f6b2d84e6b0f0f108b"
+    },
+    {
+      "role": "device_curve",
+      "destination": "fig4/device_curves/a21_knots.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "IVcurve/univariate/pos-larger/a21_knots.csv",
+      "source_git_tracked": true,
+      "bytes": 72,
+      "sha256": "dc08592102ac2a397ada8bc685c249fcecab5613f9032602588deb9bb6e41b44"
+    },
+    {
+      "role": "device_curve",
+      "destination": "fig4/device_curves/a21_nodes.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "IVcurve/univariate/pos-larger/a21_nodes.csv",
+      "source_git_tracked": true,
+      "bytes": 427,
+      "sha256": "62b38069a5d06c9ea375e9ce65d89d9b7e1c1e34f71ff7baf53c0061d90d5957"
+    },
+    {
+      "role": "device_curve",
+      "destination": "fig4/device_curves/z15_coefficients.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "IVcurve/univariate/pos-larger/z15_coefficients.csv",
+      "source_git_tracked": true,
+      "bytes": 1258,
+      "sha256": "6f9e3646739e219773f8027f4372c4ab503e71ce684558f18e99eb4ed134b76a"
+    },
+    {
+      "role": "device_curve",
+      "destination": "fig4/device_curves/z15_knots.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "IVcurve/univariate/pos-larger/z15_knots.csv",
+      "source_git_tracked": true,
+      "bytes": 94,
+      "sha256": "22d0e19fe1581e37865b785ae544d11055038e9672711c5fc01bb6b8ddea4c14"
+    },
+    {
+      "role": "device_curve",
+      "destination": "fig4/device_curves/z15_nodes.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "IVcurve/univariate/pos-larger/z15_nodes.csv",
+      "source_git_tracked": true,
+      "bytes": 462,
+      "sha256": "87b072436c119651f1846c92874ed96c8e43801834faeafc67bb1ce74824340e"
+    },
+    {
+      "role": "device_curve",
+      "destination": "fig4/device_curves/z21_coefficients.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "IVcurve/univariate/pos-larger/z21_coefficients.csv",
+      "source_git_tracked": true,
+      "bytes": 853,
+      "sha256": "68ee509adfcdb996978116d044c13f688e78f6d43b98e29f162f322a47b9cb74"
+    },
+    {
+      "role": "device_curve",
+      "destination": "fig4/device_curves/z21_knots.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "IVcurve/univariate/pos-larger/z21_knots.csv",
+      "source_git_tracked": true,
+      "bytes": 71,
+      "sha256": "ddacc454488606b81af09e41a2fe7ed1c24994583497e26a3e09437f6ead6810"
+    },
+    {
+      "role": "device_curve",
+      "destination": "fig4/device_curves/z21_nodes.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "IVcurve/univariate/pos-larger/z21_nodes.csv",
+      "source_git_tracked": true,
+      "bytes": 433,
+      "sha256": "9119037ea785e51d780cbbe9d727052139cf65d20e0a6dbb97241a64d6bac485"
+    },
+    {
+      "role": "device_curve",
+      "destination": "fig4/device_curves/zaz21_coefficients.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "IVcurve/univariate/pos-larger/zaz21_coefficients.csv",
+      "source_git_tracked": true,
+      "bytes": 1178,
+      "sha256": "a1e1d32f82a942ad36f57df3c81578490f2c6020f7b0aab09102984311819604"
+    },
+    {
+      "role": "device_curve",
+      "destination": "fig4/device_curves/zaz21_knots.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "IVcurve/univariate/pos-larger/zaz21_knots.csv",
+      "source_git_tracked": true,
+      "bytes": 89,
+      "sha256": "3fecc7cd6ec28c930b3c3f132f7c996f2140f65bbbd285dde1126aab2aa4530e"
+    },
+    {
+      "role": "device_curve",
+      "destination": "fig4/device_curves/zaz21_nodes.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "IVcurve/univariate/pos-larger/zaz21_nodes.csv",
+      "source_git_tracked": true,
+      "bytes": 558,
+      "sha256": "b2dc5d8dcad4742692b3a81ccbc96080d42c537baf88ef487aa354b8f788f48a"
+    },
+    {
+      "role": "upstream_supporting_summary",
+      "destination": "fig4/upstream_training_summaries/ablation/MNIST/NoneNegInput_PosLargerBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "results/ablation/univariate/MNIST/NoneNegInput_PosLargerBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": true,
+      "bytes": 1512,
+      "sha256": "cb450539522f56b277917b21310e92649ea32a31f8399cacc1935ba7f4104df8"
+    },
+    {
+      "role": "upstream_supporting_summary",
+      "destination": "fig4/upstream_training_summaries/ablation/FMNIST/NoneNegInput_PosLargerBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "results/ablation/univariate/FMNIST/NoneNegInput_PosLargerBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": true,
+      "bytes": 1590,
+      "sha256": "59e58f1b9fbad441d6c01d0e805b839c686618e1ad581132b5f568e2b7dace06"
+    },
+    {
+      "role": "upstream_supporting_summary",
+      "destination": "fig4/upstream_training_summaries/ablation/cifar10/NoneNegInput_PosLargerBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "results/ablation/univariate/cifar10/NoneNegInput_PosLargerBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": true,
+      "bytes": 1644,
+      "sha256": "b2ea258ca6d8d13d8a259728e1be170e83f0eba6134eb9e2c81af57eba2eeda0"
+    },
+    {
+      "role": "upstream_supporting_summary",
+      "destination": "fig4/upstream_training_summaries/same-param/MNIST/NoneNegInput_PosLargerBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "results/same-param/univariate/MNIST/NoneNegInput_PosLargerBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": true,
+      "bytes": 1566,
+      "sha256": "25f1a372e7049a4627aad04b5f47e830db6af53ca998984a8a7ec27f4b7b509c"
+    },
+    {
+      "role": "upstream_supporting_summary",
+      "destination": "fig4/upstream_training_summaries/same-param/FMNIST/NoneNegInput_PosLargerBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "results/same-param/univariate/FMNIST/NoneNegInput_PosLargerBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": true,
+      "bytes": 1602,
+      "sha256": "e7a18a208cd563fde3055aa23d8f3f8b0050c4e67e407faa391030c24a67a120"
+    },
+    {
+      "role": "upstream_supporting_summary",
+      "destination": "fig4/upstream_training_summaries/same-param/cifar10/NoneNegInput_PosLargerBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "results/same-param/univariate/cifar10/NoneNegInput_PosLargerBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": true,
+      "bytes": 1489,
+      "sha256": "94bafe6d67b5099499c9974e0464d1da107541e9340c8ec89bb7b30d19614ebf"
+    },
+    {
+      "role": "figure5a_matching_local_workbook",
+      "destination": "fig5a/published_plot_workbook/samenode-new.xlsx",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/baseline_results/samenode-new.xlsx",
+      "source_git_tracked": false,
+      "bytes": 10139,
+      "sha256": "0b3ead5afec33debd24be91ee8d228f9fa9d18714e9f8ccd66cb38066f937690"
+    },
+    {
+      "role": "historical_workbook_variant",
+      "destination": "fig5a/tjr_original_workbook/samenode-new.xlsx",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "MLP KAN compare/samenode-new.xlsx",
+      "source_git_tracked": true,
+      "bytes": 10138,
+      "sha256": "6a1537ea435162dde1a2e291584aa57a893d071405a6799673b8e18ee3a20e23"
+    },
+    {
+      "role": "historical_workbook_variant",
+      "destination": "fig5a/plot_result_workbook/samenode-new.xlsx",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/samenode-new.xlsx",
+      "source_git_tracked": true,
+      "bytes": 10167,
+      "sha256": "6f6fd57131f8e5390e4b0655c4bfa00469bfc3d698669e773508e34adc8e679c"
+    },
+    {
+      "role": "figure5b_best_matching_raw_data",
+      "destination": "fig5b/full_gaussian/scale-small/MNIST/gauss_noise.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "results/new_structure_exps/scale-small/univariate/MNIST/gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 18365951,
+      "sha256": "8a610eb88bea1bd56dc254c119c94d7155c02812af1fdd31daecbf64c5fb9544"
+    },
+    {
+      "role": "figure5b_best_matching_raw_data",
+      "destination": "fig5b/full_gaussian/scale-small/FMNIST/gauss_noise.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "results/new_structure_exps/scale-small/univariate/FMNIST/gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 20329968,
+      "sha256": "7279a78a0de8e7aa698efb20691ed0fd1f1b4f76df760f63af7d3520fce7ed79"
+    },
+    {
+      "role": "figure5b_best_matching_raw_data",
+      "destination": "fig5b/full_gaussian/scale-mid/MNIST/gauss_noise.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "results/new_structure_exps/scale-mid/univariate/MNIST/gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 18585236,
+      "sha256": "af5c31f5f668bb1d514f7ff5aadcb65bd1c7ae256f24f4932230ef67f30545d9"
+    },
+    {
+      "role": "figure5b_best_matching_raw_data",
+      "destination": "fig5b/full_gaussian/scale-mid/FMNIST/gauss_noise.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "results/new_structure_exps/scale-mid/univariate/FMNIST/gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 20489215,
+      "sha256": "bc230c8ef66140fbb2325a17cd7cb84f95072c7727be479c291762b32bb157a8"
+    },
+    {
+      "role": "figure5b_best_matching_raw_data",
+      "destination": "fig5b/full_gaussian/scale-large/MNIST/gauss_noise.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "results/new_structure_exps/scale-large/univariate/MNIST/gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 19037257,
+      "sha256": "8fe47b4a6462af5a64f448c80f9a05770f6917c18d33e20558d15624f93f9192"
+    },
+    {
+      "role": "figure5b_best_matching_raw_data",
+      "destination": "fig5b/full_gaussian/scale-large/FMNIST/gauss_noise.csv",
+      "source_label": "gitee_ricky",
+      "source_commit": "97d10d595c0167b11f4a805b1eb6e28838725c5d",
+      "source_path": "results/new_structure_exps/scale-large/univariate/FMNIST/gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 19622292,
+      "sha256": "2624a114de8611295368d99c19b542e113c7aff9e1982bfcd23051731a330130"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/guass-noise/cifar_large_gauss_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/guass-noise/cifar_large_gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 329555,
+      "sha256": "7046e7b6a33e1eb7cc9d4f4124f6104571e24ba912bfd05c4a9588a1a60aba9b"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/guass-noise/cifar_mid_gauss_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/guass-noise/cifar_mid_gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1050814,
+      "sha256": "5ababf91bf9b74a224b203bfb9eed636a09e9c3602c3a794c309a96a8e73926a"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/guass-noise/cifar_small_gauss_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/guass-noise/cifar_small_gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 358828,
+      "sha256": "c21c8f8807d7da4b80356ebf8724e534e783b2d4c6b0f6154b5cf659bac3d4bc"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/guass-noise/FM_large_gauss_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/guass-noise/FM_large_gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1528546,
+      "sha256": "c97386ebdc396007416c80315b511e54cfdbf830420cd737b777794465d1c0a6"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/guass-noise/FM_mid_gauss_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/guass-noise/FM_mid_gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1544893,
+      "sha256": "68a4f7d9ed9a0026507210e08c13ffdda6d829efe028c31966ac1d17b6a29ba1"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/guass-noise/FM_small_gauss_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/guass-noise/FM_small_gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1518274,
+      "sha256": "7b7c6110de69697ff7cdf092bc4644a809ce691f970bd984f40186b2ddabfffe"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/guass-noise/MNIST_large_gauss_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/guass-noise/MNIST_large_gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1406462,
+      "sha256": "48081998bfc22766ce981f50fbb36041f05fe9094c1dfbd33bc31d2bd0e73d2c"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/guass-noise/MNIST_mid_gauss_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/guass-noise/MNIST_mid_gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1396836,
+      "sha256": "0e098f4a7eead7373b8f83629aad9ec195bbf7e34b03e81bdbf48b3833093719"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/guass-noise/MNIST_small_gauss_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/guass-noise/MNIST_small_gauss_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1367598,
+      "sha256": "e919c32c85bc1e937d55719c046e6d6990752244c6de084e66b6c1cfa9cef249"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/uniform-noise/cifar_large_uniform_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/uniform-noise/cifar_large_uniform_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 334514,
+      "sha256": "425007163b68d62bf01ed3f7964671a006af89c9694e1c5ff813a1d311b4db06"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/uniform-noise/cifar_mid_uniform_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/uniform-noise/cifar_mid_uniform_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1055773,
+      "sha256": "a789081e7f28f8c6e98023776be699e3e68a0faccfb910ce782aa3627fc51d04"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/uniform-noise/cifar_small_uniform_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/uniform-noise/cifar_small_uniform_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 362181,
+      "sha256": "06f43e84904e99893d6571a7f521013edc631c3ebbfe99cfbdc135aaab924d67"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/uniform-noise/FM_large_uniform_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/uniform-noise/FM_large_uniform_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1518008,
+      "sha256": "cc2c83b5dd80a0f947289400d90ef10ea0cf778c0a91d3d16533d7a1a55a05ff"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/uniform-noise/FM_mid_uniform_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/uniform-noise/FM_mid_uniform_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1544426,
+      "sha256": "ae8b395d5435e8a22342bc96dc2d300b5a4c9b73c035d1799636d74047d4a3c2"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/uniform-noise/FM_small_uniform_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/uniform-noise/FM_small_uniform_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1564040,
+      "sha256": "adbf94d3cc2b7c6e0c3d606b87cacab6be0e81313e352aefe7adee69763b2014"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/uniform-noise/MNIST_large_uniform_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/uniform-noise/MNIST_large_uniform_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1411922,
+      "sha256": "3920399e6439d7aba5d6ea76ad577ece6cfee5894d2836601a3fa65f132c0856"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/uniform-noise/MNIST_mid_uniform_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/uniform-noise/MNIST_mid_uniform_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1348549,
+      "sha256": "43cd2abeee74ee63642da4fe70078aea69324f1e4d5fd7216b286f0d1bf08b27"
+    },
+    {
+      "role": "historical_noise_alternative",
+      "destination": "fig5b/historical_archive/uniform-noise/MNIST_small_uniform_noise.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/uniform-noise/MNIST_small_uniform_noise.csv",
+      "source_git_tracked": true,
+      "bytes": 1378673,
+      "sha256": "d1d44d3a782255ae03fb2a819892d42735175653b209642fd7bf3fa0ba2b27a8"
+    },
+    {
+      "role": "historical_three_run_table_data",
+      "destination": "tables/three_run_archive/Table1/CIFAR.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "MLP KAN compare/table data/meanresult/Table1/CIFAR.csv",
+      "source_git_tracked": true,
+      "bytes": 2116,
+      "sha256": "acd88fe4465de931514fd1a6dadb667245d3a0f454d10408bb44a14312feb972"
+    },
+    {
+      "role": "historical_three_run_table_data",
+      "destination": "tables/three_run_archive/Table1/FashionMNIST.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "MLP KAN compare/table data/meanresult/Table1/FashionMNIST.csv",
+      "source_git_tracked": true,
+      "bytes": 1923,
+      "sha256": "7312c1f95d19636487ea091279e2760f0653b80c04a75f1afd84cbbe2316eb0b"
+    },
+    {
+      "role": "historical_three_run_table_data",
+      "destination": "tables/three_run_archive/Table1/MNIST.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "MLP KAN compare/table data/meanresult/Table1/MNIST.csv",
+      "source_git_tracked": true,
+      "bytes": 1886,
+      "sha256": "1e517cdae203d5d5b8c311aad67727b0489c93db628fbc54d32daa066a5c8604"
+    },
+    {
+      "role": "historical_three_run_table_data",
+      "destination": "tables/three_run_archive/Table2/CIFAR.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "MLP KAN compare/table data/meanresult/Table2/CIFAR.csv",
+      "source_git_tracked": true,
+      "bytes": 2101,
+      "sha256": "7dd647cbc512e0befe087b4ff3f19d2c9a6bb370c4da2615ae802e4001ec20df"
+    },
+    {
+      "role": "historical_three_run_table_data",
+      "destination": "tables/three_run_archive/Table2/FashionMNIST.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "MLP KAN compare/table data/meanresult/Table2/FashionMNIST.csv",
+      "source_git_tracked": true,
+      "bytes": 1955,
+      "sha256": "cf237a2b5c36625cc90d766a74e43ac3533290ccda19d27fd55c2c9fda391a35"
+    },
+    {
+      "role": "historical_three_run_table_data",
+      "destination": "tables/three_run_archive/Table2/MNIST.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "MLP KAN compare/table data/meanresult/Table2/MNIST.csv",
+      "source_git_tracked": true,
+      "bytes": 1901,
+      "sha256": "d3787ef5ed652c0b5c081680c4cac5b71a723056b9c744f9a450c8f0dcd43a09"
+    },
+    {
+      "role": "historical_table_or_hyperparameter_source",
+      "destination": "tables/other_plot_result_sources/newCMTDAF-test.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/newCMTDAF-test.csv",
+      "source_git_tracked": true,
+      "bytes": 331,
+      "sha256": "318f77a9c380fb0e2b3be53d2e7c2b8afa0d49b8d2a1d7f165414bbadaf15ebd"
+    },
+    {
+      "role": "historical_table_or_hyperparameter_source",
+      "destination": "tables/other_plot_result_sources/newKANanlog-sn-FM.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/newKANanlog-sn-FM.csv",
+      "source_git_tracked": true,
+      "bytes": 5184,
+      "sha256": "85f40e3e3e98a876e2490f92b9dfff1fed302c491f1876220c96726fe843539f"
+    },
+    {
+      "role": "historical_table_or_hyperparameter_source",
+      "destination": "tables/other_plot_result_sources/newKANanlog-sn-MNIST.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/newKANanlog-sn-MNIST.csv",
+      "source_git_tracked": true,
+      "bytes": 7253,
+      "sha256": "92a309217a258a881133ab78ad0c539c2ab7c40ae0941670a4c756eba5a3b43d"
+    },
+    {
+      "role": "historical_table_or_hyperparameter_source",
+      "destination": "tables/other_plot_result_sources/newKANanlogcifar-hyper-512-3td.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/newKANanlogcifar-hyper-512-3td.csv",
+      "source_git_tracked": true,
+      "bytes": 841,
+      "sha256": "c2d6f24150cf88afae6fb682c87a82f717c41c7242ed7dda36c56ffa8bcc6888"
+    },
+    {
+      "role": "historical_table_or_hyperparameter_source",
+      "destination": "tables/other_plot_result_sources/newKANanlogcifar-hyper.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/newKANanlogcifar-hyper.csv",
+      "source_git_tracked": true,
+      "bytes": 4169,
+      "sha256": "61e4551a1681fe5d63b947ff89ce91ce2d6107c2f6fb691142743bf7e9977faa"
+    },
+    {
+      "role": "historical_table_or_hyperparameter_source",
+      "destination": "tables/other_plot_result_sources/newKANanlogcifar.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/newKANanlogcifar.csv",
+      "source_git_tracked": true,
+      "bytes": 1238,
+      "sha256": "bbd727ffc0fb8872a69f76edbdd3affe1cc1977aaebda137797e817e3e961ac6"
+    },
+    {
+      "role": "historical_table_or_hyperparameter_source",
+      "destination": "tables/other_plot_result_sources/newKANanlogFM-hyper.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/newKANanlogFM-hyper.csv",
+      "source_git_tracked": true,
+      "bytes": 4094,
+      "sha256": "3f5fdb23a4d776f4ed58d80a0eb3599d88802e14daddf9a2cb312ca167fc8e58"
+    },
+    {
+      "role": "historical_table_or_hyperparameter_source",
+      "destination": "tables/other_plot_result_sources/newKANanlogFM.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/newKANanlogFM.csv",
+      "source_git_tracked": true,
+      "bytes": 1201,
+      "sha256": "46edcb55ffa25f468cf8d2ab692f63331999c3169dae177b0556142d87641a85"
+    },
+    {
+      "role": "historical_table_or_hyperparameter_source",
+      "destination": "tables/other_plot_result_sources/newKANanlogMNIST-hyper.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/newKANanlogMNIST-hyper.csv",
+      "source_git_tracked": true,
+      "bytes": 3996,
+      "sha256": "7bd158370525b7fbf65fe5938e6400e9cd135f6b2fdfdeb6e2067d33f12fa29d"
+    },
+    {
+      "role": "historical_table_or_hyperparameter_source",
+      "destination": "tables/other_plot_result_sources/newKANanlogMNIST.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/newKANanlogMNIST.csv",
+      "source_git_tracked": true,
+      "bytes": 1156,
+      "sha256": "6115ad566224a77e4bb966ec23533a3cbd84e6bc383c290c004ffa20a803c662"
+    },
+    {
+      "role": "historical_table_or_hyperparameter_source",
+      "destination": "tables/other_plot_result_sources/other model FM.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/other model FM.csv",
+      "source_git_tracked": true,
+      "bytes": 14271,
+      "sha256": "e0496828e1ff2ae977bc69fafebdf9ff52aef10f3fd29af82a692fc8adb03dcf"
+    },
+    {
+      "role": "historical_table_or_hyperparameter_source",
+      "destination": "tables/other_plot_result_sources/othermodel-samenode-FM.csv",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/othermodel-samenode-FM.csv",
+      "source_git_tracked": true,
+      "bytes": 10763,
+      "sha256": "6f63ee5446c7c87e4caa62305b0145fba0ee2c8c32538a8f2562b9aafceca33e"
+    },
+    {
+      "role": "historical_plotting_notebook",
+      "destination": "notebooks/comparison_plot.ipynb",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "MLP KAN compare/comparison_plot.ipynb",
+      "source_git_tracked": true,
+      "bytes": 116938,
+      "sha256": "35819a13789c61772c63f4f2eec5ef50be37ae73fda4f17fa49dada58cb95a94"
+    },
+    {
+      "role": "historical_plotting_notebook",
+      "destination": "notebooks/ablation_plot.ipynb",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/ablation画图.ipynb",
+      "source_git_tracked": true,
+      "bytes": 3291642,
+      "sha256": "b651667cdce462c338d6bb7018b3ca934f4b27a6f3ee65b08c9cb5a34ef5836e"
+    },
+    {
+      "role": "historical_plotting_notebook",
+      "destination": "notebooks/hyper_plot.ipynb",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "plot-result/hyper画图.ipynb",
+      "source_git_tracked": true,
+      "bytes": 1152831,
+      "sha256": "53f9d6a628f5059b4e5a905b0358388b2e81add1088311d8f72499ff1e0d345a"
+    },
+    {
+      "role": "historical_plotting_notebook",
+      "destination": "notebooks/noise_plot.ipynb",
+      "source_label": "gitee_tjr",
+      "source_commit": "aaa4b581cea602092a8fa88f4658f5b585731661",
+      "source_path": "权重误差实验/noise plot.ipynb",
+      "source_git_tracked": true,
+      "bytes": 2162650,
+      "sha256": "ded0319d13d5dde8463620e20bb66f6b25d32d5c60abf833eb8c383e6e05a912"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/all.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/all.csv",
+      "source_git_tracked": false,
+      "bytes": 1091,
+      "sha256": "b757edd5ebca8d8099f2de2ae0ab3d1ee7a95156eea72b5113046f18d19086fc"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/cifar_barplot.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/cifar_barplot.csv",
+      "source_git_tracked": false,
+      "bytes": 2382,
+      "sha256": "b598f0ba872ad699236c925a0b9e98a180ad6484b0c1247cbec485a30577e9f3"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/cifar_lr_bs_hd.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/cifar_lr_bs_hd.csv",
+      "source_git_tracked": false,
+      "bytes": 4283,
+      "sha256": "cd5901612a1aba3d3dbb8284d18ee900923e53fcec95a35ae52a606250cab0fa"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/FMNIST_barplot.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/FMNIST_barplot.csv",
+      "source_git_tracked": false,
+      "bytes": 2227,
+      "sha256": "816fa920755e6909182c1f4fd4c73c0701f86dd632623fc775770c6f32a7be8f"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/FMNIST_lr_bs_hd.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/FMNIST_lr_bs_hd.csv",
+      "source_git_tracked": false,
+      "bytes": 4014,
+      "sha256": "c79bdb8b0966193e6aace951072bbfb129320c373e003c645afbea524d46a2e8"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/line/FMNIST/NoneNegInput_PosNormBasis_lineFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/line/FMNIST/NoneNegInput_PosNormBasis_lineFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 407,
+      "sha256": "fc3ad367b9e23c1e5220bf31dbc0846f9f78140bac0bfaebc3e70a12986b3015"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/line/FMNIST/train_process/NoneNegInput_PosNormBasis_lineFit_PosHC_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/line/FMNIST/train_process/NoneNegInput_PosNormBasis_lineFit_PosHC_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 18545,
+      "sha256": "45bebbaa93b04270c067457b10bd2c5f4da0c405bf20fc985c1b1490cc10c312"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/poly/deg15/FMNIST/NoneNegInput_PosNormBasis_15polyFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/poly/deg15/FMNIST/NoneNegInput_PosNormBasis_15polyFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 407,
+      "sha256": "187db4d286f169b82a08188f1ac8a0f90cc4ad7f37402468a7c377d6e73d6dee"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/poly/deg15/FMNIST/train_process/NoneNegInput_PosNormBasis_15polyFit_PosHC_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/poly/deg15/FMNIST/train_process/NoneNegInput_PosNormBasis_15polyFit_PosHC_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 22570,
+      "sha256": "c79022c66cd0276b755b53c4b3d3cdf281666639f441f78d758932b4021dc7f5"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/univariate/FMNIST/NoneNegInput_PosNormBasis_univariateFit_None_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/univariate/FMNIST/NoneNegInput_PosNormBasis_univariateFit_None_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 406,
+      "sha256": "0c7dbc9839e665e5280cef0760ea01aa8aad4d3f3bacc030fde24df56f8c1ad6"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/univariate/FMNIST/NoneNegInput_PosNormBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/univariate/FMNIST/NoneNegInput_PosNormBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 407,
+      "sha256": "913a6366498e390e6ab6109af5510754412afd77d4a02d325756faaab723ca9f"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/univariate/FMNIST/NoneNegInput_PosNormBasis_univariateFit_PosHC_layerNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/univariate/FMNIST/NoneNegInput_PosNormBasis_univariateFit_PosHC_layerNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 406,
+      "sha256": "fa828247d77b51665631fa6973b9592f0c014748ea1a0f7d7a84747e94b66259"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/univariate/FMNIST/NoneNegInput_PosNormBasis_univariateFit_PosHC_NoneNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/univariate/FMNIST/NoneNegInput_PosNormBasis_univariateFit_PosHC_NoneNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 406,
+      "sha256": "f331fdac7922822ccb5b385fde37a888088b0b29806087b1f47b89c2eb4227c2"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/univariate/FMNIST/NoneNegInput_PosNormBasis_univariateFit_sigmoid_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/univariate/FMNIST/NoneNegInput_PosNormBasis_univariateFit_sigmoid_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 406,
+      "sha256": "20dbc95f0e34ff90a5f0ad83680f4f3aa9b0d0efd61fcfc4233aeb908a2ac753"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/univariate/FMNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_None_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/univariate/FMNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_None_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 16541,
+      "sha256": "739055dc88ef3c71c092b3045fafe5aaef6a025abd00fd9dba0f6d0e025e7de6"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/univariate/FMNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/univariate/FMNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 19702,
+      "sha256": "185d1eab43284bd6ba2ef1c035090d31c9996d79a658a31701c677ebb60e12e5"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/univariate/FMNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_PosHC_layerNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/univariate/FMNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_PosHC_layerNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 21480,
+      "sha256": "de5a72c6d8b5f7eccb79d6a87ca562e09e5f238a5699923a27bc7d7c21fb4c3b"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/univariate/FMNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_PosHC_NoneNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/univariate/FMNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_PosHC_NoneNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 18422,
+      "sha256": "86c57ff268fdb20d4d758d66455de8dc5cd7780632de2dbff7de4f2354d5f9ff"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_FMNIST/univariate/FMNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_sigmoid_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_FMNIST/univariate/FMNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_sigmoid_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 24098,
+      "sha256": "634d0a94887e9da1a6c7d6e8e6e7b9148890789df15a49c4466527cf39ba28ac"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/line/MNIST/NoneNegInput_PosNormBasis_lineFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/line/MNIST/NoneNegInput_PosNormBasis_lineFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 401,
+      "sha256": "df0fd1a2de6f1fe76b4f9b75e92b64eee91f3d75e4c1dd512d6a7ab80ad1cf3e"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/line/MNIST/train_process/NoneNegInput_PosNormBasis_lineFit_PosHC_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/line/MNIST/train_process/NoneNegInput_PosNormBasis_lineFit_PosHC_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 32339,
+      "sha256": "6335200134c22771f6cd83b471b3641d8fd1fdd670e675ca2fbf5ed28d806c6c"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/poly/deg15/MNIST/NoneNegInput_PosNormBasis_15polyFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/poly/deg15/MNIST/NoneNegInput_PosNormBasis_15polyFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 401,
+      "sha256": "089336a28ba72dcc6ce186a732020288ab99f0cd2bb2a87759919e8db779cfd9"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/poly/deg15/MNIST/train_process/NoneNegInput_PosNormBasis_15polyFit_PosHC_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/poly/deg15/MNIST/train_process/NoneNegInput_PosNormBasis_15polyFit_PosHC_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 37465,
+      "sha256": "c629d618deb92da8fe0a06f0be179c59510c2bdbf4724ec1d507a7f03edda6cd"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/univariate/MNIST/NoneNegInput_PosNormBasis_univariateFit_None_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/univariate/MNIST/NoneNegInput_PosNormBasis_univariateFit_None_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 401,
+      "sha256": "bf703c5a333e40e35ecb36546456c20ec65a2759eca0e0b74b53737cc5335734"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/univariate/MNIST/NoneNegInput_PosNormBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/univariate/MNIST/NoneNegInput_PosNormBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 401,
+      "sha256": "a147e40ab6f45e9ba3a703462e1b8e3d93ac1596c5f4fc42074f37abc87e0bf5"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/univariate/MNIST/NoneNegInput_PosNormBasis_univariateFit_PosHC_layerNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/univariate/MNIST/NoneNegInput_PosNormBasis_univariateFit_PosHC_layerNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 401,
+      "sha256": "cf30611686f72addb28d35d5fb4b0b27996681c696a34d68be084549a47621bd"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/univariate/MNIST/NoneNegInput_PosNormBasis_univariateFit_PosHC_NoneNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/univariate/MNIST/NoneNegInput_PosNormBasis_univariateFit_PosHC_NoneNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 401,
+      "sha256": "715763c18f876f77565067f7fdb67638b67ad63cf3abc9ca3d4860890f05e54c"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/univariate/MNIST/NoneNegInput_PosNormBasis_univariateFit_sigmoid_batchNorm_A21-Z21-Z15.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/univariate/MNIST/NoneNegInput_PosNormBasis_univariateFit_sigmoid_batchNorm_A21-Z21-Z15.csv",
+      "source_git_tracked": false,
+      "bytes": 401,
+      "sha256": "053b09ff179a2bd3a937370489026cfe543fe444ce5fa6a8918de5f94ba427e4"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/univariate/MNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_None_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/univariate/MNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_None_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 23551,
+      "sha256": "b9292652622f746c4bf16b5890f3c5dcee2551ce80cb4191d5a4d10ba10105c8"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/univariate/MNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/univariate/MNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_PosHC_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 25720,
+      "sha256": "a1c6e8f178ed72d1f342520647c4885dc181b17526eff7212c1d2ed0049e5edb"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/univariate/MNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_PosHC_layerNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/univariate/MNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_PosHC_layerNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 40606,
+      "sha256": "559a35ffac0494dc3c41bcb6c8fb941603023a75bd7c278d43d3306e6a98e4e6"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/univariate/MNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_PosHC_NoneNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/univariate/MNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_PosHC_NoneNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 14102,
+      "sha256": "79e15c37d2f80c6bf7c590d0f77e074fc7b71182c10de7d4160d6c184231bef0"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/Johnny_MNIST/univariate/MNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_sigmoid_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/Johnny_MNIST/univariate/MNIST/train_process/NoneNegInput_PosNormBasis_univariateFit_sigmoid_batchNorm_A21-Z21-Z15_all_epochs.csv",
+      "source_git_tracked": false,
+      "bytes": 24290,
+      "sha256": "3e436cf8294fced700e3af203c589c1f96eb97a1529e18695f8ab09042cd5198"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/MNIST_barplot.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/MNIST_barplot.csv",
+      "source_git_tracked": false,
+      "bytes": 2194,
+      "sha256": "6506bb5a978fa7b55caff852e7281c457429763195b3c5818e3e41faa94d89da"
+    },
+    {
+      "role": "appendix_plot_data_local_variant",
+      "destination": "appendix/hyper_data_local/MNIST_lr_bs_hd.csv",
+      "source_label": "local_archive",
+      "source_commit": "6663dfbb1bf3463c9371caafa1a6efe2fd36fc62",
+      "source_path": "reference/paper_results/hyper_data/MNIST_lr_bs_hd.csv",
+      "source_git_tracked": false,
+      "bytes": 3948,
+      "sha256": "ee61e9b7f2919cfa2238a11768f4bf953e61cb134ca33c565dcd5a6a9081b8d5"
+    }
+  ],
+  "derived_artifacts": [
+    {
+      "path": "tables/published_values.json",
+      "source": "manuscript/KANalogue.pdf pages 8 and 15",
+      "rows": 36,
+      "sha256": "fa8dced918bd5e3f99f4ea4eff976dc5c8412b5863c27aaf40a9d1d696b8cab9"
+    }
+  ]
+}

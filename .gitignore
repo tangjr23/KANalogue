@@ -23,3 +23,6 @@ FOLDERINFO.md
 results/
 data/*
 checkpoints/
+
+# Keep the KANalogue paper with its figure-data provenance.
+!figure_data/manuscript/KANalogue.pdf

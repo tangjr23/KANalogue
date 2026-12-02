@@ -1,0 +1,489 @@
+{
+  "source": "manuscript/KANalogue.pdf, printed Tables 1 and 2",
+  "type": "manual_transcription_from_publication",
+  "warning": "These are printed paper values, not recalculated means from historical three-run CSVs.",
+  "rows": [
+    {
+      "table": "Table 1",
+      "dataset": "MNIST",
+      "method": "MLP_RTD",
+      "architecture": [
+        196,
+        64,
+        10
+      ],
+      "parameter_count": 13258,
+      "accuracy_pct": 97.17,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "MNIST",
+      "method": "MLP_CMTD",
+      "architecture": [
+        196,
+        64,
+        10
+      ],
+      "parameter_count": 13258,
+      "accuracy_pct": 96.73,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "MNIST",
+      "method": "KAN_Bspline",
+      "architecture": [
+        196,
+        64,
+        10
+      ],
+      "parameter_count": 92288,
+      "accuracy_pct": 97.68,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "MNIST",
+      "method": "KAN_Gottlieb",
+      "architecture": [
+        196,
+        64,
+        10
+      ],
+      "parameter_count": 52866,
+      "accuracy_pct": 93.15,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "MNIST",
+      "method": "KANalogue_2",
+      "architecture": [
+        196,
+        64,
+        10
+      ],
+      "parameter_count": 26570,
+      "accuracy_pct": 97.71,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "MNIST",
+      "method": "KANalogue_3",
+      "architecture": [
+        196,
+        64,
+        10
+      ],
+      "parameter_count": 39754,
+      "accuracy_pct": 97.35,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "FashionMNIST",
+      "method": "MLP_RTD",
+      "architecture": [
+        784,
+        256,
+        10
+      ],
+      "parameter_count": 203530,
+      "accuracy_pct": 88.26,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "FashionMNIST",
+      "method": "MLP_CMTD",
+      "architecture": [
+        784,
+        256,
+        10
+      ],
+      "parameter_count": 203530,
+      "accuracy_pct": 86.68,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "FashionMNIST",
+      "method": "KAN_Bspline",
+      "architecture": [
+        784,
+        256,
+        10
+      ],
+      "parameter_count": 1219584,
+      "accuracy_pct": 89.19,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "FashionMNIST",
+      "method": "KAN_Gottlieb",
+      "architecture": [
+        784,
+        256,
+        10
+      ],
+      "parameter_count": 813570,
+      "accuracy_pct": 87.62,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "FashionMNIST",
+      "method": "KANalogue_2",
+      "architecture": [
+        784,
+        256,
+        10
+      ],
+      "parameter_count": 407306,
+      "accuracy_pct": 88.82,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "FashionMNIST",
+      "method": "KANalogue_3",
+      "architecture": [
+        784,
+        256,
+        10
+      ],
+      "parameter_count": 610570,
+      "accuracy_pct": 88.44,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "CIFAR10",
+      "method": "MLP_RTD",
+      "architecture": [
+        3072,
+        1024,
+        256,
+        10
+      ],
+      "parameter_count": 3411722,
+      "accuracy_pct": 47.35,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "CIFAR10",
+      "method": "MLP_CMTD",
+      "architecture": [
+        3072,
+        1024,
+        256,
+        10
+      ],
+      "parameter_count": 3411722,
+      "accuracy_pct": 38.99,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "CIFAR10",
+      "method": "KAN_Bspline",
+      "architecture": [
+        3072,
+        1024,
+        256,
+        10
+      ],
+      "parameter_count": 20462592,
+      "accuracy_pct": 58.99,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "CIFAR10",
+      "method": "KAN_Gottlieb",
+      "architecture": [
+        3072,
+        1024,
+        256,
+        10
+      ],
+      "parameter_count": 13644291,
+      "accuracy_pct": 49.3,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "CIFAR10",
+      "method": "KANalogue_2",
+      "architecture": [
+        3072,
+        1024,
+        256,
+        10
+      ],
+      "parameter_count": 6824714,
+      "accuracy_pct": 47.74,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 1",
+      "dataset": "CIFAR10",
+      "method": "KANalogue_3",
+      "architecture": [
+        3072,
+        1024,
+        256,
+        10
+      ],
+      "parameter_count": 10235146,
+      "accuracy_pct": 49.69,
+      "pdf_page": 8
+    },
+    {
+      "table": "Table 2",
+      "dataset": "MNIST",
+      "method": "MLP_RTD",
+      "architecture": [
+        196,
+        128,
+        10
+      ],
+      "parameter_count": 26506,
+      "accuracy_pct": 97.63,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "MNIST",
+      "method": "MLP_CMTD",
+      "architecture": [
+        196,
+        128,
+        10
+      ],
+      "parameter_count": 26506,
+      "accuracy_pct": 97.36,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "MNIST",
+      "method": "KAN_Bspline",
+      "architecture": [
+        196,
+        20,
+        10
+      ],
+      "parameter_count": 28840,
+      "accuracy_pct": 96.85,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "MNIST",
+      "method": "KAN_Gottlieb",
+      "architecture": [
+        196,
+        32,
+        10
+      ],
+      "parameter_count": 26434,
+      "accuracy_pct": 96.71,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "MNIST",
+      "method": "KANalogue_2",
+      "architecture": [
+        196,
+        64,
+        10
+      ],
+      "parameter_count": 26570,
+      "accuracy_pct": 97.38,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "MNIST",
+      "method": "KANalogue_3",
+      "architecture": [
+        196,
+        42,
+        10
+      ],
+      "parameter_count": 26092,
+      "accuracy_pct": 96.96,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "FashionMNIST",
+      "method": "MLP_RTD",
+      "architecture": [
+        784,
+        512,
+        64,
+        10
+      ],
+      "parameter_count": 435402,
+      "accuracy_pct": 88.48,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "FashionMNIST",
+      "method": "MLP_CMTD",
+      "architecture": [
+        784,
+        512,
+        64,
+        10
+      ],
+      "parameter_count": 435402,
+      "accuracy_pct": 84.61,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "FashionMNIST",
+      "method": "KAN_Bspline",
+      "architecture": [
+        784,
+        80,
+        10
+      ],
+      "parameter_count": 444640,
+      "accuracy_pct": 88.6,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "FashionMNIST",
+      "method": "KAN_Gottlieb",
+      "architecture": [
+        784,
+        128,
+        10
+      ],
+      "parameter_count": 406786,
+      "accuracy_pct": 85.31,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "FashionMNIST",
+      "method": "KANalogue_2",
+      "architecture": [
+        784,
+        256,
+        10
+      ],
+      "parameter_count": 407306,
+      "accuracy_pct": 88.44,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "FashionMNIST",
+      "method": "KANalogue_3",
+      "architecture": [
+        784,
+        170,
+        10
+      ],
+      "parameter_count": 405460,
+      "accuracy_pct": 88.65,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "CIFAR10",
+      "method": "MLP_RTD",
+      "architecture": [
+        3072,
+        2048,
+        512,
+        10
+      ],
+      "parameter_count": 7347722,
+      "accuracy_pct": 48.93,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "CIFAR10",
+      "method": "MLP_CMTD",
+      "architecture": [
+        3072,
+        2048,
+        512,
+        10
+      ],
+      "parameter_count": 7347722,
+      "accuracy_pct": 40.02,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "CIFAR10",
+      "method": "KAN_Bspline",
+      "architecture": [
+        3072,
+        300,
+        256,
+        10
+      ],
+      "parameter_count": 7006720,
+      "accuracy_pct": 58.97,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "CIFAR10",
+      "method": "KAN_Gottlieb",
+      "architecture": [
+        3072,
+        512,
+        256,
+        10
+      ],
+      "parameter_count": 6827523,
+      "accuracy_pct": 53.11,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "CIFAR10",
+      "method": "KANalogue_2",
+      "architecture": [
+        3072,
+        1024,
+        256,
+        10
+      ],
+      "parameter_count": 6824714,
+      "accuracy_pct": 45.31,
+      "pdf_page": 15
+    },
+    {
+      "table": "Table 2",
+      "dataset": "CIFAR10",
+      "method": "KANalogue_3",
+      "architecture": [
+        3072,
+        682,
+        256,
+        10
+      ],
+      "parameter_count": 6819592,
+      "accuracy_pct": 47.7,
+      "pdf_page": 15
+    }
+  ]
+}
